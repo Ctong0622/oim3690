@@ -28,3 +28,11 @@ https://oim3690-qea0hr6rf-ctong0622.vercel.app/ai-chat.html
 [Canvas Deadline Helper - Live Website](https://ctong0622.github.io/canvas-deadline-helper/)
 
 A Chrome extension that highlights upcoming Canvas assignment deadlines and helps students stay organized.
+
+## Final Project
+
+[AI Car Buying Advisor - GitHub Repository](https://github.com/Ctong0622/ai-car-buying-advisor)
+
+[AI Car Buying Advisor - Live Website](https://ai-car-buying-advisor.vercel.app/)
+
+An AI-powered website that helps users find the right car based on their budget, vehicle type, and personal preferences.
